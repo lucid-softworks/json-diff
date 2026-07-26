@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/json-diff",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Produce deterministic JSON Patches between JSON values.",
   "keywords": [
     "diff",
