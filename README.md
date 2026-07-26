@@ -3,6 +3,8 @@
 Produces deterministic RFC 6902 patches for JSON-compatible values.
 
 ```ts
+import { jsonDiff } from "@lucid-softworks/json-diff";
+
 const patch = jsonDiff({ count: 1 }, { count: 2 });
 // [{ op: "replace", path: "/count", value: 2 }]
 ```
