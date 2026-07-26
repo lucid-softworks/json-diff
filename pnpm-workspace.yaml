@@ -1,0 +1,8 @@
+minimumReleaseAgeExclude:
+  - "@lucid-softworks/deep-equal@0.1.0"
+  - "@lucid-softworks/json-patch@0.1.0"
+  - "@lucid-softworks/json-pointer@0.1.0"
+  - "@lucid-softworks/oxfmt-config@0.1.1"
+  - "@lucid-softworks/oxlint-config@0.1.0"
+  - "@lucid-softworks/tsconfig@0.1.0"
+  - "@lucid-softworks/vitest-config@0.1.1"
